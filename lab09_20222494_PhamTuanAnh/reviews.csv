@@ -1,0 +1,4 @@
+ReviewID,UserName,Rating,Comment,ProductCategory,ReviewDate
+1,A,5," good   product!!!",DIEN TU,2024-01-01
+2,A,6,"bad!!!",dien tu,2024-01-02
+3,B,3,"ok",Thoi trang,2024-01-03
